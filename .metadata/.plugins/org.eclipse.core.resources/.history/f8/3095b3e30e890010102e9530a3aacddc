@@ -1,0 +1,8 @@
+package exemplos;
+
+public class Alunos {
+	//ATRIBUTOS - CARACTERÍSTICAS
+	int matricula;
+	String nome;
+	String email;
+}
